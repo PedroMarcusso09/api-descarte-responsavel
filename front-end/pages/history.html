@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Histórico de Descartes</title>
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <link rel="stylesheet" href="../assets/css/forms.css" />
+  <link rel="stylesheet" href="../assets/css/tables.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>Histórico de Descartes</h1>
+    <a class="back-link" href="../index.html">← Voltar</a>
+  </header>
+
+  <main class="container">
+
+    <h2>Filtros</h2>
+
+    <form id="filterForm" class="form-card">
+
+      <div class="form-group">
+        <label for="filterUserName">Nome do usuário</label>
+        <input id="filterUserName" name="filterUserName" />
+      </div>
+
+      <div class="form-group">
+        <label for="filterWasteType">Tipo de resíduo</label>
+        <select id="filterWasteType" name="filterWasteType">
+          <option value="">Todos</option>
+          <option value="plastico">Plástico</option>
+          <option value="papel">Papel</option>
+          <option value="vidro">Vidro</option>
+          <option value="metal">Metal</option>
+          <option value="organico">Orgânico</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+
+        <div class="form-group">
+          <label for="filterStartDate">Data inicial</label>
+          <input id="filterStartDate" type="date" name="filterStartDate" />
+        </div>
+
+        <div class="form-group">
+          <label for="filterEndDate">Data final</label>
+          <input id="filterEndDate" type="date" name="filterEndDate" />
+        </div>
+
+      </div>
+
+      <div class="form-group">
+        <label for="filterPointId">Ponto de descarte</label>
+        <select id="filterPointId" name="filterPointId">
+          <option value="">Todos</option>
+        </select>
+      </div>
+
+      <button class="btn-primary" type="submit">Filtrar</button>
+
+    </form>
+
+    <h2>Resultados</h2>
+
+    <table id="historyTable" class="data-table">
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Usuário</th>
+          <th>Tipo</th>
+          <th>Ponto</th>
+        </tr>
+      </thead>
+
+      <tbody>
+      </tbody>
+    </table>
+
+  </main>
+
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/history.js"></script>
+
+</body>
+</html>

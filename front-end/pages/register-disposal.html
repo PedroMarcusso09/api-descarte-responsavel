@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registrar Descarte</title>
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <link rel="stylesheet" href="../assets/css/forms.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>Registrar Descarte</h1>
+    <a class="back-link" href="../index.html">← Voltar</a>
+  </header>
+
+  <main class="container">
+
+    <form id="disposalForm" class="form-card">
+
+      <div class="form-group">
+        <label for="userName">Nome do usuário</label>
+        <input id="userName" name="userName" required />
+      </div>
+
+      <div class="form-group">
+        <label for="pointId">Ponto de descarte</label>
+        <select id="pointId" name="pointId" required>
+          <option value="">Carregando...</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="wasteType">Tipo de resíduo</label>
+        <select id="wasteType" name="wasteType" required>
+          <option value="">Selecione</option>
+          <option value="plastico">Plástico</option>
+          <option value="papel">Papel</option>
+          <option value="vidro">Vidro</option>
+          <option value="metal">Metal</option>
+          <option value="organico">Orgânico</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="disposalDate">Data do descarte</label>
+        <input id="disposalDate" type="date" name="disposalDate" required />
+      </div>
+
+      <button class="btn-primary" type="submit">Registrar descarte</button>
+
+      <p id="feedbackMessage" class="feedback"></p>
+
+    </form>
+
+  </main>
+
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/register-disposal.js"></script>
+
+</body>
+</html>
